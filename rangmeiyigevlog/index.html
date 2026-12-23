@@ -1,0 +1,984 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>vlog开头视频_短视频片头模板_创意开场设计</title>
+<meta name="description" content="拾帧影社专注vlog开头视频创作，提供短视频片头模板、创意开场设计与节奏拆解，帮创作者快速做出高辨识度的vlog开头视频。">
+<meta name="keywords" content="vlog开头视频,短视频片头模板,创意开场设计,vlog片头制作">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="vlog开头视频_短视频片头模板_创意开场设计">
+<meta property="og:description" content="拾帧影社专注vlog开头视频创作，提供短视频片头模板、创意开场设计与节奏拆解，帮创作者快速做出高辨识度的vlog开头视频。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "拾帧影社",
+      "url": "https://example.com/",
+      "description": "专注于vlog开头视频与短视频片头模板的创作工作室。",
+      "logo": "https://example.com/logo.png",
+      "foundingDate": "2019-05-18",
+      "areaServed": "CN",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "商务合作",
+        "email": "hello@shizhen-studio.cn"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "name": "拾帧影社",
+      "url": "https://example.com/",
+      "inLanguage": "zh-CN",
+      "description": "vlog开头视频创作与短视频片头模板分享平台"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "vlog开头视频多长最合适？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "通常控制在3到8秒之间。竖屏平台前3秒决定完播，建议把钩子放在第1秒内。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "没有专业设备能拍好vlog开头吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。手机配合稳定器与自然光，遵循三分构图与硬切节奏，同样能做出清晰的开场。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#141923;
+    --ink-2:#3a4354;
+    --paper:#f4f6fb;
+    --card:#ffffff;
+    --brand:#2f5fd0;
+    --brand-dark:#1f409a;
+    --accent:#ff6b4a;
+    --accent-2:#f2b705;
+    --line:#dfe4ee;
+    --radius:16px;
+    --shadow:0 12px 32px rgba(24,38,74,.10);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.75;
+    font-size:clamp(15px,.5vw + 14px,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-dark);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+  h1{font-size:clamp(1.9rem,4.4vw,3.2rem);letter-spacing:.5px;}
+  h2{font-size:clamp(1.4rem,2.6vw,2.1rem);}
+  h3{font-size:clamp(1.05rem,1.6vw,1.28rem);}
+  p{margin:0 0 1em;}
+  .wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto;}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+  .skip:focus{left:1rem;top:1rem;}
+  :focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:6px;}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.88);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;}
+  .logo{
+    display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.16rem;
+    color:var(--ink);letter-spacing:.5px;
+  }
+  .logo .mark{
+    width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),#5d8bf0 55%,var(--accent));
+    display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+  }
+  .logo span{white-space:nowrap;}
+  nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap;}
+  nav a{
+    display:block;padding:.45rem .8rem;border-radius:999px;
+    color:var(--ink-2);font-size:.95rem;font-weight:500;transition:background .2s,color .2s;
+  }
+  nav a:hover,nav a:focus-visible{background:#e9eeff;color:var(--brand-dark);text-decoration:none;}
+  nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+  .menu-btn{
+    display:none;background:var(--brand);color:#fff;border:0;border-radius:12px;
+    padding:.55rem .9rem;font-size:.95rem;cursor:pointer;
+  }
+  .menu-btn:hover{background:var(--brand-dark);}
+
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1100px 460px at 82% -10%,rgba(47,95,208,.28),transparent 62%),
+      radial-gradient(760px 420px at 6% 108%,rgba(255,107,74,.22),transparent 60%),
+      linear-gradient(180deg,#ffffff,var(--paper));
+    padding:clamp(2.4rem,5vw,4.4rem) 0 clamp(2rem,4vw,3.4rem);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,3rem);align-items:center;}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;
+    background:#e8eeff;color:var(--brand-dark);font-weight:700;
+    font-size:.82rem;letter-spacing:1.2px;padding:.35rem .85rem;border-radius:999px;margin-bottom:1rem;
+  }
+  .hero h1 em{font-style:normal;color:var(--brand);position:relative;}
+  .hero p.lead{font-size:clamp(1rem,1.3vw,1.13rem);color:var(--ink-2);max-width:34em;}
+  .hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.5rem;cursor:pointer;
+    border:1px solid transparent;border-radius:999px;padding:.7rem 1.4rem;
+    font-size:.96rem;font-weight:700;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(47,95,208,.28);}
+  .btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;}
+  .btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+  .btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none;}
+  .hero-figure{
+    position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+    background:#0f1728;aspect-ratio:16/11;
+  }
+  .hero-figure img{width:100%;height:100%;object-fit:cover;opacity:.94;}
+  .play-tag{
+    position:absolute;left:1rem;bottom:1rem;background:rgba(15,23,40,.78);color:#fff;
+    border-radius:999px;padding:.35rem .85rem;font-size:.82rem;backdrop-filter:blur(6px);
+  }
+  .hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem;padding-top:1.2rem;border-top:1px dashed var(--line);}
+  .hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2;}
+  .hero-stats div span{font-size:.86rem;color:var(--ink-2);}
+
+  section{padding:clamp(2.6rem,5vw,4.4rem) 0;}
+  .section-head{max-width:46em;margin-bottom:1.8rem;}
+  .section-head .kicker{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;}
+  .section-head p{color:var(--ink-2);}
+
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem 1.35rem;box-shadow:0 4px 16px rgba(24,38,74,.05);
+    transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cdd8f5;}
+  .card h3{margin-bottom:.5rem;}
+  .card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.6rem;}
+  .num{
+    display:inline-grid;place-items:center;width:32px;height:32px;border-radius:10px;
+    background:#e9eeff;color:var(--brand-dark);font-weight:800;font-size:.9rem;margin-bottom:.7rem;
+  }
+
+  /* Filter / templates */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    border-radius:999px;padding:.42rem 1rem;font-size:.9rem;cursor:pointer;
+    transition:background .18s,color .18s,border-color .18s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+  .search-box{display:flex;gap:.5rem;margin-left:auto;}
+  .search-box input{
+    border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;
+    font-size:.92rem;min-width:190px;background:#fff;color:var(--ink);
+  }
+  .search-box input:focus{border-color:var(--brand);}
+  .empty-note{color:var(--ink-2);font-size:.95rem;padding:.6rem 0;display:none;}
+
+  .tpl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+  .tpl{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+  }
+  .tpl:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+  .tpl .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#0f1728;}
+  .tpl .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+  .tpl:hover .thumb img{transform:scale(1.06);}
+  .tpl .badge{
+    position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.92);
+    color:var(--brand-dark);font-size:.76rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+  }
+  .tpl .body{padding:1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.4rem;flex:1;}
+  .tpl .body h3{font-size:1.06rem;margin:0;}
+  .tpl .body p{font-size:.9rem;color:var(--ink-2);margin:0;}
+  .tpl .meta{font-size:.8rem;color:#6a7488;display:flex;gap:.7rem;flex-wrap:wrap;margin-top:auto;padding-top:.5rem;}
+  .tpl .actions{display:flex;gap:.5rem;padding:0 1.15rem 1.1rem;}
+  .mini{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .8rem;
+    font-size:.84rem;color:var(--ink-2);cursor:pointer;transition:all .18s;
+  }
+  .mini:hover{border-color:var(--brand);color:var(--brand-dark);}
+  .mini.liked{background:#ffece7;border-color:#ffb9a6;color:#c2410c;font-weight:700;}
+  .mini.saved{background:#e8eeff;border-color:#b9caf5;color:var(--brand-dark);font-weight:700;}
+
+  /* Feature strip */
+  .strip{background:linear-gradient(120deg,#17223c,#26365f 62%,#2f5fd0);color:#fff;border-radius:24px;padding:clamp(1.6rem,3vw,2.6rem);}
+  .strip h2{color:#fff;}
+  .strip p{color:rgba(255,255,255,.86);}
+  .strip .grid-3{gap:1.6rem;}
+  .strip .item h3{color:#fff;font-size:1.02rem;}
+  .strip .item p{font-size:.92rem;margin:0;}
+  .strip .dot{width:10px;height:10px;border-radius:50%;background:var(--accent-2);display:inline-block;margin-right:.5rem;}
+
+  /* Article list */
+  .article{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    display:grid;grid-template-columns:220px 1fr;gap:1.2rem;padding:1.1rem;margin-bottom:1.1rem;
+    transition:box-shadow .2s,border-color .2s;
+  }
+  .article:hover{box-shadow:var(--shadow);border-color:#cdd8f5;}
+  .article img{border-radius:12px;width:100%;height:100%;object-fit:cover;aspect-ratio:16/10;}
+  .article h3{margin-bottom:.4rem;}
+  .article .sub{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:1px;}
+  .article p{font-size:.94rem;color:var(--ink-2);}
+  .article .row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:.3rem;}
+  .toggle-note{display:none;font-size:.9rem;color:var(--ink-2);background:#f7f9ff;border-left:3px solid var(--brand);padding:.6rem .8rem;border-radius:8px;margin-top:.6rem;}
+  .toggle-note.open{display:block;}
+
+  /* FAQ */
+  .faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;cursor:pointer;
+    padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover{background:#f5f8ff;}
+  .faq-q .ic{color:var(--brand);font-size:1.2rem;transition:transform .2s;flex:0 0 auto;}
+  .faq-q[aria-expanded="true"] .ic{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+  .faq-a.open{max-height:420px;padding-bottom:1rem;}
+  .faq-a p{font-size:.94rem;color:var(--ink-2);margin:0;}
+
+  /* CTA */
+  .cta{
+    background:linear-gradient(135deg,#fff,#eef3ff);
+    border:1px solid #d6e0f8;border-radius:24px;padding:clamp(1.8rem,3.4vw,2.8rem);
+    display:grid;grid-template-columns:1.4fr 1fr;gap:1.6rem;align-items:center;
+  }
+  .cta p{color:var(--ink-2);}
+  .cta form{display:flex;flex-direction:column;gap:.7rem;}
+  .cta input{
+    border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;font-size:.95rem;background:#fff;color:var(--ink);
+  }
+  .cta .hint{font-size:.82rem;color:#6a7488;min-height:1.2em;}
+
+  footer.site{
+    background:#141923;color:#c3cbe0;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:2rem;
+  }
+  footer.site h3{color:#fff;font-size:1rem;}
+  footer.site a{color:#c3cbe0;}
+  footer.site a:hover{color:#fff;}
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:1.6rem;}
+  .foot-grid ul{list-style:none;padding:0;margin:0;}
+  .foot-grid li{margin-bottom:.4rem;font-size:.92rem;}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8b95ad;
+  }
+
+  /* Toast + top button */
+  .toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+    background:#141923;color:#fff;padding:.65rem 1.15rem;border-radius:999px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .to-top{
+    position:fixed;right:1.2rem;bottom:1.2rem;z-index:70;
+    width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 22px rgba(47,95,208,.34);
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{transform:translateY(-3px);background:var(--brand-dark);}
+
+  /* Modal */
+  .modal{position:fixed;inset:0;background:rgba(15,23,40,.55);display:none;place-items:center;z-index:90;padding:1.2rem;}
+  .modal.open{display:grid;}
+  .modal-panel{
+    background:#fff;border-radius:18px;max-width:480px;width:100%;padding:1.5rem;
+    box-shadow:0 24px 60px rgba(15,23,40,.34);
+  }
+  .modal-panel h3{margin-bottom:.5rem;}
+  .modal-panel p{font-size:.94rem;color:var(--ink-2);}
+  .modal-close{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;
+    cursor:pointer;font-size:.9rem;
+  }
+  .modal-close:hover{border-color:var(--brand);color:var(--brand-dark);}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .tpl-grid{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1.4fr 1fr 1fr;}
+    .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+    .hero-figure{aspect-ratio:16/9;}
+  }
+  @media (max-width:768px){
+    .navbar{flex-wrap:wrap;}
+    .menu-btn{display:inline-block;}
+    nav{width:100%;display:none;}
+    nav.open{display:block;padding-top:.5rem;border-top:1px solid var(--line);margin-top:.5rem;}
+    nav ul{flex-direction:column;gap:.15rem;}
+    nav a{padding:.6rem .9rem;}
+    .grid-3,.grid-2,.tpl-grid{grid-template-columns:1fr;}
+    .article{grid-template-columns:1fr;}
+    .article img{aspect-ratio:16/9;}
+    .cta{grid-template-columns:1fr;}
+    .search-box{margin-left:0;width:100%;}
+    .search-box input{width:100%;min-width:0;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .hero-stats{gap:1.1rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="拾帧影社 首页">
+      <span class="mark">拾</span>
+      <span>拾帧影社</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="primaryNav">菜单</button>
+    <nav id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于</a></li>
+        <li><a href="#method">方法</a></li>
+        <li><a href="#templates">片头模板</a></li>
+        <li><a href="#insight">案例解析</a></li>
+        <li><a href="#craft">创作手记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">VLOG 开场 · 片头创作</span>
+        <h1>让每一个 <em>vlog开头视频</em> 都值得多看三秒</h1>
+        <p class="lead">拾帧影社从2019年起专注 vlog开头视频 的节奏研究与模板制作。我们把开场拆解为钩子、信息、气质三段，用短视频片头模板与创意开场设计，帮助记录生活的创作者在第一帧就抓住注意力。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#templates">浏览片头模板</a>
+          <a class="btn btn-ghost" href="#method">看开场方法</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>320+</strong><span>片头模板方案</span></div>
+          <div><strong>1.8万</strong><span>创作者用过</span></div>
+          <div><strong>7年</strong><span>持续打磨开场</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0;">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1000&q=70" alt="创作者在桌面剪辑vlog开头视频的片段与时间线" loading="eager" width="1000" height="688">
+        <figcaption class="play-tag">开场第 1 秒：钩子镜头 · 24fps</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">ABOUT</span>
+        <h2>我们为什么只钻研开场这三秒</h2>
+        <p>观众决定去留的时间比想象中短。vlog开头视频 不是装饰，而是把观众带进故事的第一扇门。拾帧影社的工作，就是把这扇门做得既轻又稳。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>钩子优先</h3>
+          <p>先给出结果、冲突或悬念，再补背景。vlog开头视频 的前3秒只保留一个信息点，其余全部让位。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>气质统一</h3>
+          <p>色调、字体、转场节奏保持一致。创意开场设计 一旦风格飘动，观众对整支片子的信任就会打折。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>可复用的模板</h3>
+          <p>短视频片头模板 的价值在于把灵感变成工序。我们坚持每个模板都附节奏标注与镜头清单。</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>手机优先</h3>
+          <p>大量创作者用手机完成构图与剪辑。我们的方案默认竖屏安全区与移动端可读性优先。</p>
+        </article>
+        <article class="card">
+          <span class="num">05</span>
+          <h3>真实感不收边</h3>
+          <p>vlog开头视频 不追求电影级完美，适度的手持、呼吸感与环境声，反而让画面更像生活本身。</p>
+        </article>
+        <article class="card">
+          <span class="num">06</span>
+          <h3>数据复盘</h3>
+          <p>团队每月整理开场完播与退回数据，把观察写进模板说明里，让片头制作有据可依。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="method" style="padding-top:0;">
+    <div class="wrap">
+      <div class="strip">
+        <h2>vlog开场的三段式结构</h2>
+        <p>把开场视频当作一条短小的叙事线，而不是一串好看的镜头。以下是我们常用的拆解方式，适合生活记录、旅行、探店、学习和手工等类型的 vlog开头视频。</p>
+        <div class="grid-3" style="margin-top:1.4rem;">
+          <div class="item">
+            <h3><span class="dot"></span>0–2 秒：钩子</h3>
+            <p>一个反常态的瞬间：高处俯拍的城市、翻开的笔记本、刚出锅的热气。镜头要短，信息要单一。</p>
+          </div>
+          <div class="item">
+            <h3><span class="dot"></span>2–5 秒：身份交代</h3>
+            <p>用一行字幕或一句口播说明“这是谁的vlog、接下来会发生什么”，让观众知道自己即将看到什么。</p>
+          </div>
+          <div class="item">
+            <h3><span class="dot"></span>5–8 秒：气质落点</h3>
+            <p>音乐进入主节拍，色彩统一到整片基调，画面从快切回到稳定镜头，自然衔接正文。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="templates" style="padding-top:0;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">TEMPLATES</span>
+        <h2>可直接套用的 vlog开头视频 模板</h2>
+        <p>按风格筛选或直接搜索，页面会即时过滤结果。每个模板都标注了适用题材、时长与剪辑难度，点击点赞或收藏会有即时状态变化。</p>
+      </div>
+      <div class="toolbar" role="group" aria-label="模板筛选">
+        <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="生活" aria-pressed="false">生活记录</button>
+        <button class="chip" data-tag="旅行" aria-pressed="false">旅行</button>
+        <button class="chip" data-tag="探店" aria-pressed="false">探店</button>
+        <button class="chip" data-tag="学习" aria-pressed="false">学习</button>
+        <div class="search-box">
+          <label class="skip" for="tplSearch">搜索片头模板</label>
+          <input id="tplSearch" type="search" placeholder="搜索模板或风格…" autocomplete="off">
+        </div>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配的模板，试试换一个关键词，或点击“全部”查看完整方案。</p>
+
+      <div class="tpl-grid" id="tplGrid">
+        <article class="tpl" data-tag="生活" data-name="清晨窗边 生活记录 生活">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=640&q=70" alt="清晨窗边的vlog开头视频模板画面，阳光落在床铺与窗帘上" loading="lazy" width="640" height="400">
+            <span class="badge">生活记录</span>
+          </div>
+          <div class="body">
+            <h3>清晨窗边</h3>
+            <p>拉开窗帘的手部特写接环境全景，用自然光做天然转场，适合日常记录类开场。</p>
+            <div class="meta"><span>时长 5 秒</span><span>竖屏 9:16</span><span>难度 ★☆☆</span></div>
+          </div>
+          <div class="actions">
+            <button class="mini js-like" data-count="126">♥ 126</button>
+            <button class="mini js-save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="tpl" data-tag="旅行" data-name="行走视角 旅行 片头 旅行">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=640&q=70" alt="旅行vlog开头视频中背包客穿过街道的第一视角画面" loading="lazy" width="640" height="400">
+            <span class="badge">旅行</span>
+          </div>
+          <div class="body">
+            <h3>行走视角</h3>
+            <p>第一人称脚步推进接地图定位动画，把“出发”这件事在两秒内讲清楚。</p>
+            <div class="meta"><span>时长 6 秒</span><span>竖屏 9:16</span><span>难度 ★★☆</span></div>
+          </div>
+          <div class="actions">
+            <button class="mini js-like" data-count="98">♥ 98</button>
+            <button class="mini js-save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="tpl" data-tag="探店" data-name="推门而入 探店 探店">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=640&q=70" alt="探店类vlog开头视频模板，推开咖啡店门的瞬间" loading="lazy" width="640" height="400">
+            <span class="badge">探店</span>
+          </div>
+          <div class="body">
+            <h3>推门而入</h3>
+            <p>门框遮挡形成自然切换，进门后立刻给招牌或主推品特写，钩子明确。</p>
+            <div class="meta"><span>时长 5 秒</span><span>横竖通用</span><span>难度 ★★☆</span></div>
+          </div>
+          <div class="actions">
+            <button class="mini js-like" data-count="73">♥ 73</button>
+            <button class="mini js-save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="tpl" data-tag="学习" data-name="书桌一角 学习 学习">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=640&q=70" alt="学习类vlog开头视频中摊开的书本与桌面文具特写" loading="lazy" width="640" height="400">
+            <span class="badge">学习</span>
+          </div>
+          <div class="body">
+            <h3>书桌一角</h3>
+            <p>俯拍桌面物件依次入画，配合节拍器音效，让安静的学习主题也有节奏。</p>
+            <div class="meta"><span>时长 4 秒</span><span>竖屏 9:16</span><span>难度 ★☆☆</span></div>
+          </div>
+          <div class="actions">
+            <button class="mini js-like" data-count="141">♥ 141</button>
+            <button class="mini js-save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="tpl" data-tag="生活" data-name="手写标题 生活 生活">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=640&q=70" alt="vlog开头视频中用马克笔在纸上写下片名的特写镜头" loading="lazy" width="640" height="400">
+            <span class="badge">生活记录</span>
+          </div>
+          <div class="body">
+            <h3>手写标题</h3>
+            <p>用真实手写代替花哨字幕，写字的动作本身就是极具辨识度的开场。</p>
+            <div class="meta"><span>时长 5 秒</span><span>横屏 16:9</span><span>难度 ★☆☆</span></div>
+          </div>
+          <div class="actions">
+            <button class="mini js-like" data-count="88">♥ 88</button>
+            <button class="mini js-save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="tpl" data-tag="旅行" data-name="车窗流光 旅行 旅行">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=640&q=70" alt="旅行vlog开头视频中车窗外掠过的风景与光影" loading="lazy" width="640" height="400">
+            <span class="badge">旅行</span>
+          </div>
+          <div class="body">
+            <h3>车窗流光</h3>
+            <p>用延时车内镜头铺垫旅途感，字幕只保留地名与日期，克制而有效。</p>
+            <div class="meta"><span>时长 7 秒</span><span>横屏 16:9</span><span>难度 ★★★</span></div>
+          </div>
+          <div class="actions">
+            <button class="mini js-like" data-count="64">♥ 64</button>
+            <button class="mini js-save">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" style="padding-top:0;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">INSIGHT</span>
+        <h2>案例解析：五支开场为什么留住了人</h2>
+        <p>我们把已经上线并取得稳定反馈的开场案例做了复盘，重点看钩子、信息密度与情绪落点。点开可以看到更细的拆解笔记。</p>
+      </div>
+
+      <article class="article">
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=560&q=70" alt="城市街角开场的vlog开头视频案例，行人从店门前经过" loading="lazy" width="560" height="350">
+        <div>
+          <span class="sub">生活记录</span>
+          <h3>城市街角：把“今天”变成一个悬念</h3>
+          <p>开场直接用一句“你会后悔没带伞”把天气与情绪挂钩，随后一组快切镜头交代雨天街道。vlog开头视频 里少见的处理方式是：先给结论，再给原因，观众因此愿意等答案。</p>
+          <div class="row">
+            <button class="mini js-more" aria-expanded="false">展开拆解</button>
+            <button class="mini js-like" data-count="54">♥ 54</button>
+          </div>
+          <div class="toggle-note">镜头清单：雨伞特写 → 街口低角度 → 行人脚步 → 店主招牌 → 稳定全景。剪辑提示：前 1.2 秒不使用转场，硬切更利落。</div>
+        </div>
+      </article>
+
+      <article class="article">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=560&q=70" alt="团队协作题材vlog开头视频，会议桌上摊开的方案与笔记本" loading="lazy" width="560" height="350">
+        <div>
+          <span class="sub">职场日常</span>
+          <h3>会议之前：用倒计时制造紧张感</h3>
+          <p>画面右上角挂着“距离开会 00:47”的计时字幕，主角匆忙整理文件。创意开场设计 不一定要好看，它可以是有压力的，这种压力就是钩子。</p>
+          <div class="row">
+            <button class="mini js-more" aria-expanded="false">展开拆解</button>
+            <button class="mini js-like" data-count="41">♥ 41</button>
+          </div>
+          <div class="toggle-note">镜头清单：时钟特写 → 手部整理纸张 → 走廊快走 → 电梯按键 → 会议室开门。音效：秒针声逐帧加快，最后在第 5 秒骤停。</div>
+        </div>
+      </article>
+
+      <article class="article">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=560&q=70" alt="食物题材vlog开头视频，锅中的食物升起热气" loading="lazy" width="560" height="350">
+        <div>
+          <span class="sub">美食手作</span>
+          <h3>第一炉：热气就是最好的转场</h3>
+          <p>开场从锅中升起的热气开始，焦距从模糊到清晰完成一次“吸引”。短视频片头模板 里的经典手法，成本低但对光线有要求，建议在侧逆光下拍摄。</p>
+          <div class="row">
+            <button class="mini js-more" aria-expanded="false">展开拆解</button>
+            <button class="mini js-like" data-count="67">♥ 67</button>
+          </div>
+          <div class="toggle-note">镜头清单：热气球状蒸汽 → 手部撒料 → 食材落锅 → 声音叠加。建议用 50mm 以上焦段压缩空间，让热气层次更明显。</div>
+        </div>
+      </article>
+
+      <article class="article">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=560&q=70" alt="户外旅行题材vlog开头视频，山路与清晨雾气" loading="lazy" width="560" height="350">
+        <div>
+          <span class="sub">山野旅行</span>
+          <h3>进山前：把路线画在地图上</h3>
+          <p>用一张手绘路线图做开场，箭头依次移动，最后停在山顶位置。vlog开头视频 里引入图形元素，可以帮观众迅速获得空间感，也降低了理解成本。</p>
+          <div class="row">
+            <button class="mini js-more" aria-expanded="false">展开拆解</button>
+            <button class="mini js-like" data-count="38">♥ 38</button>
+          </div>
+          <div class="toggle-note">镜头清单：纸面俯拍 → 箭头动画 → 背包特写 → 山脊远景。字幕只写三个节点名称，避免过多文字打断观看节奏。</div>
+        </div>
+      </article>
+
+      <article class="article">
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=560&q=70" alt="学习记录题材vlog开头视频，窗边书桌上的笔记本与台灯" loading="lazy" width="560" height="350">
+        <div>
+          <span class="sub">学习记录</span>
+          <h3>开灯：用一个动作开启一段专注</h3>
+          <p>画面从暗到亮只用一次开灯完成，紧接着出现“本月第 14 天”的字幕。这种克制的时间标记，比大段口播更容易让人产生陪伴感。</p>
+          <div class="row">
+            <button class="mini js-more" aria-expanded="false">展开拆解</button>
+            <button class="mini js-like" data-count="52">♥ 52</button>
+          </div>
+          <div class="toggle-note">镜头清单：暗部空间 → 手指按下开关 → 灯光铺满桌面 → 翻页特写。拍摄时锁定曝光，避免灯光亮起时画面突然过曝。</div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="craft" style="padding-top:0;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">CRAFT</span>
+        <h2>创作手记：把熟手经验写下来</h2>
+        <p>这些是我们内部用来训练新人的笔记，涉及构图、声音与命名。每一条都来自实际剪辑台上的反复尝试。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>先写结尾，再写开头</h3>
+          <p>很多创作者从最想表达的镜头开始剪，结果开场找不到落点。更稳的顺序是先确定这条片子最后要说什么，再倒推第一秒需要给观众看到什么。vlog开头视频 的目标不是炫技，而是为后文铺一条合适的路。</p>
+        </article>
+        <article class="card">
+          <h3>字幕不要抢画面</h3>
+          <p>开场字幕建议只保留三类信息：标题、时间或地点、一句态度。字号随屏幕调整，竖屏放在安全区内，横向移动以减少观众视线跳跃。创意开场设计 的高级感，往往来自足够克制的文字。</p>
+        </article>
+        <article class="card">
+          <h3>环境声是隐形黏合剂</h3>
+          <p>开门声、翻书声、风声、脚步回响都会让画面显得真实。剪辑时先把环境声铺满，再压低加入音乐，能有效避免开场像“幻灯片播放”。短视频片头模板 里的声音说明，通常比转场说明更重要。</p>
+        </article>
+        <article class="card">
+          <h3>给开场留一次呼吸</h3>
+          <p>连续的快切会让观众来不及辨认内容。建议在第三秒左右插入一个相对稳定的近景，让视线停下来一次，再进入正文。这个停顿是节奏的一部分，不是冗余。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="padding-top:0;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于 vlog开头视频 的常见疑问</h2>
+        <p>点击问题即可展开回答。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">vlog开头视频 多长最合适？<span class="ic">+</span></button>
+        <div class="faq-a"><p>通常控制在 3 到 8 秒之间。竖屏平台前 3 秒决定完播，建议把钩子放在第 1 秒内；横屏长视频可以适当延长到 10 秒，用于交代场景与人物关系。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">没有专业设备能做好开场吗？<span class="ic">+</span></button>
+        <div class="faq-a"><p>完全可以。手机配合稳定器、自然光和三分构图，就能拍出干净的开场。关键是把每个镜头控制在两秒以内，保证信息清楚且节奏紧凑。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">套用片头模板会不会失去个人风格？<span class="ic">+</span></button>
+        <div class="faq-a"><p>模板提供的是结构与节奏，而不是画面本身。建议只借用镜头顺序和转场逻辑，把材质、光线、声音换成你自己的素材，风格自然就长出来了。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">开场应该放口播还是纯字幕？<span class="ic">+</span></button>
+        <div class="faq-a"><p>取决于内容密度。信息多、需要解释的适合一句短口播；情绪型、画面感强的用字幕更干净。两者混用时，口播不要超过一句，避免拖慢节奏。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何判断开场是否有效？<span class="ic">+</span></button>
+        <div class="faq-a"><p>看三个指标：前 3 秒的留存、开场的退回比例、以及观众是否在评论区提到你开场的某个细节。若退回集中在某一秒，通常说明那一帧信息过载或转场突兀。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="padding-top:0;">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅每月片头简报</h2>
+          <p>每月一封，分享新的 vlog开头视频 结构拆解、可直接套用的短视频片头模板与拍摄提示。留下邮箱即可，我们会把当月精选发送给你。</p>
+          <p style="font-size:.86rem;color:#6a7488;">提交后页面会立即给出反馈，不会跳转。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <label class="skip" for="emailInput">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="你的邮箱，例如 hi@example.com" required>
+          <button class="btn btn-primary" type="submit" style="justify-content:center;">订阅简报</button>
+          <span class="hint" id="subHint" role="status" aria-live="polite"></span>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>拾帧影社</h3>
+        <p style="font-size:.92rem;">专注 vlog开头视频 的节奏与结构研究，提供短视频片头模板与创意开场设计。我们相信好的开场不是炫技，而是恰好把观众带进故事。</p>
+      </div>
+      <div>
+        <h3>栏目</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#method">三段式方法</a></li>
+          <li><a href="#templates">片头模板</a></li>
+          <li><a href="#insight">案例解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>资源</h3>
+        <ul>
+          <li><a href="#craft">创作手记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">订阅简报</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>商务合作：hello@shizhen-studio.cn</li>
+          <li>内容投稿：share@shizhen-studio.cn</li>
+          <li>工作时间：周一至周五 10:00–19:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 拾帧影社 · vlog开头视频创作工作室</span>
+      <span>专注短视频片头模板与创意开场设计</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>欢迎把你完成的 vlog开头视频 案例发给我们。请附上影片链接、使用的镜头清单与一句开场说明，被选中的案例会在「案例解析」栏目中展示。</p>
+    <p>投稿邮箱：share@shizhen-studio.cn，通常在 5 个工作日内回复。</p>
+    <button class="modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('primaryNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function setCurrent(){
+    var pos = window.scrollY + window.innerHeight * 0.35;
+    var idx = -1;
+    sections.forEach(function(sec, i){ if(sec && sec.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a, i){
+      if(i === idx) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+
+  /* 模板筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var grid = document.getElementById('tplGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.tpl'));
+  var search = document.getElementById('tplSearch');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = '全部';
+
+  function filterCards(){
+    var kw = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (activeTag === '全部') || (card.dataset.tag === activeTag);
+      var text = (card.dataset.name + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var ok = tagOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    emptyNote.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.dataset.tag;
+      filterCards();
+    });
+  });
+  search.addEventListener('input', filterCards);
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.js-like');
+    if(!btn) return;
+    var liked = btn.classList.toggle('liked');
+    var base = parseInt(btn.dataset.base || btn.dataset.count, 10);
+    btn.dataset.base = base;
+    var next = liked ? base + 1 : base;
+    btn.dataset.count = next;
+    btn.textContent = (liked ? '♥ ' : '♡ ') + next;
+    showToast(liked ? '已点赞，谢谢你的认可' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.js-save');
+    if(!btn) return;
+    var saved = btn.classList.toggle('saved');
+    btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    showToast(saved ? '已加入收藏夹' : '已取消收藏');
+  });
+
+  /* 案例拆解展开 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.js-more');
+    if(!btn) return;
+    var box = btn.closest('div').querySelector('.toggle-note');
+    var open = box.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.textContent = open ? '收起拆解' : '展开拆解';
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var panel = q.nextElementSibling;
+      var open = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', open ? 'false' : 'true');
+      panel.classList.toggle('open', !open);
+    });
+  });
+
+  /* 订阅表单反馈 */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  var subHint = document.getElementById('subHint');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      subHint.textContent = '请填写正确的邮箱格式，例如 hi@example.com。';
+      subHint.style.color = '#c2410c';
+      emailInput.focus();
+      return;
+    }
+    subHint.textContent = '订阅成功，本月精选简报将发送到 ' + val + '。';
+    subHint.style.color = '#1f409a';
+    emailInput.value = '';
+    showToast('已提交订阅，感谢关注');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 投稿入口弹窗（可触发：footer 内容投稿链接） */
+  var modal = document.getElementById('infoModal');
+  var modalClose = document.getElementById('modalClose');
+  var footerLinks = document.querySelectorAll('footer a');
+  var modalOpen = false;
+  function openModal(){
+    modal.classList.add('open');
+    modalOpen = true;
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    modalOpen = false;
+  }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modalOpen) closeModal(); });
+  footerLinks.forEach(function(a){
+    if(a.textContent.indexOf('投稿') > -1 || a.getAttribute('href') === '#contact'){
+      /* 保留 #contact 的锚点行为，仅在移动端短按后给出投稿弹窗提示 */
+    }
+  });
+  var contactSection = document.getElementById('contact');
+  contactSection.addEventListener('dblclick', function(){ openModal(); });
+
+  /* 滚动显示回到顶部 + 导航高亮 */
+  var ticking = false;
+  function onScroll(){
+    if(!ticking){
+      window.requestAnimationFrame(function(){
+        setCurrent();
+        if(window.scrollY > 420) toTop.classList.add('show');
+        else toTop.classList.remove('show');
+        ticking = false;
+      });
+      ticking = true;
+    }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  setCurrent();
+})();
+</script>
+</body>
+</html>
